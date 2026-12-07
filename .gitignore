@@ -11,3 +11,5 @@ data/*.xlsx
 
 .vscode/
 .DS_Store
+
+reflection.txt
